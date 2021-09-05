@@ -1,5 +1,5 @@
 #
-#  Be sure to run `pod spec lint Swift-YouTube-Player.podspec' to ensure this is a
+#  Be sure to run `pod spec lint YouTubePlayer-Swift.podspec' to ensure this is a
 #  valid spec and to remove all comments including this before submitting the spec.
 #
 #  To learn more about Podspec attributes see http://docs.cocoapods.org/specification.html
@@ -15,31 +15,21 @@ Pod::Spec.new do |s|
   #  summary should be tweet-length, and the description more in depth.
   #
 
-  s.name         = "Swift-YouTube-Player"
-  s.version      = "0.2"
-  s.summary      = "A swift port of the YouTube helper (embedded player) for IOS"
+  s.name         = "YouTubePlayer-Swift"
+  s.version      = "1.0"
+  s.summary      = "A swift port of the YouTube helper (embedded player) for IOS."
 
   s.description  = <<-DESC
-                   A longer description of Swift-YouTube-Player in Markdown format.
-
-                   * Think: Why did you write this? What is the focus? What does it do?
-                   * CocoaPods will be using this to generate tags, and improve search results.
-                   * Try to keep it short, snappy and to the point.
-                   * Finally, don't worry about the indent, CocoaPods strips it!
+                        I forked it from https://github.com/coreyauger/Swift-YouTube-Player.git
+                        A longer description of Swift-YouTube-Player in Markdown format.
+                        * Think: Why did you write this? What is the focus? What does it do?
+                        * CocoaPods will be using this to generate tags, and improve search results.
+                        * Try to keep it short, snappy and to the point.
+                        * Finally, don't worry about the indent, CocoaPods strips it!
                    DESC
 
-  s.homepage     = "https://github.com/coreyauger/Swift-YouTube-Player"
-  # s.screenshots  = "www.example.com/screenshots_1.gif", "www.example.com/screenshots_2.gif"
+  s.homepage     = "https://github.com/kieuquangloc147/YouTubePlayer-Swift/"
 
-
-  # ―――  Spec License  ――――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
-  #
-  #  Licensing your code is important. See http://choosealicense.com for more info.
-  #  CocoaPods will detect a license file if there is a named LICENSE*
-  #  Popular ones are 'MIT', 'BSD' and 'Apache License, Version 2.0'.
-  #
-
-  # s.license      = "MIT (example)"
   s.license      = { :type => "MIT", :file => "license.txt" }
 
 
@@ -53,10 +43,10 @@ Pod::Spec.new do |s|
   #  profile URL.
   #
 
-  s.author             = { "Corey Auger" => "coreyauger@gmail.com" }
-  # Or just: s.author    = "Corey Auger"
-  # s.authors            = { "Corey Auger" => "coreyauger@gmail.com" }
-  # s.social_media_url   = "http://twitter.com/Corey Auger"
+  s.author             = { "QuangLoc" => "kieuquangloc147@gmail.com" }
+  # Or just: s.author    = "QuangLoc"
+  # s.authors            = { "QuangLoc" => "kieuquangloc147@gmail.com" }
+  # s.social_media_url   = "http://twitter.com/QuangLoc"
 
   # ――― Platform Specifics ――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
   #
@@ -64,12 +54,14 @@ Pod::Spec.new do |s|
   #  the deployment target. You can optionally include the target after the platform.
   #
 
-  #s.platform     = :ios
-  s.platform     = :ios, "8.0"
+  # s.platform     = :ios
+  s.platform     = :ios, "9.0"
 
   #  When using multiple platforms
   # s.ios.deployment_target = "5.0"
   # s.osx.deployment_target = "10.7"
+  # s.watchos.deployment_target = "2.0"
+  # s.tvos.deployment_target = "9.0"
 
 
   # ――― Source Location ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
@@ -78,7 +70,7 @@ Pod::Spec.new do |s|
   #  Supports git, hg, bzr, svn and HTTP.
   #
 
-  s.source       = { :git => "https://github.com/coreyauger/Swift-YouTube-Player.git", :tag => "0.2" }
+  s.source       = { :git => "https://github.com/kieuquangloc147/YouTubePlayer-Swift.git", :tag => "1.0" }
 
 
   # ――― Source Code ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
@@ -89,8 +81,8 @@ Pod::Spec.new do |s|
   #  Not including the public_header_files will make all headers public.
   #
 
-  s.source_files  = "Classes", "Classes/**/*.{h,m}", "YouTubePlayer/**/*.{swift,h,m}"
-  s.exclude_files = "Classes/Exclude"
+    s.source_files  = "Classes", "Classes/**/*.{h,m}", "YouTubePlayer/**/*.{swift,h,m}"
+    s.exclude_files = "Classes/Exclude"
 
   # s.public_header_files = "Classes/**/*.h"
 
